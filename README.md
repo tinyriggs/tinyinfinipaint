@@ -1,3 +1,5 @@
+This is a fork of [Infinitpaint](https://github.com/ErrorAtLine0/infinipaint) so that I can test out an idea I had.
+
 <div align="center">
 	<img alt="InfiniPaint Logo" src="https://raw.githubusercontent.com/ErrorAtLine0/infinipaint/refs/heads/main/logo.svg" width=150/>
 	<h3>Infinite Space, Infinite Zoom, Collaborative Drawing</h3>
